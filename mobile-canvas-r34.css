@@ -1,0 +1,7 @@
+/* The app keeps its Figma coordinate system, then scales as one phone canvas.
+   This makes every mobile viewport responsive without stretching individual UI pieces. */
+html,body{min-height:100%;margin:0}
+body{min-height:100svh;display:grid;place-items:center;background:#eef3fb}
+#air2-phone-shell{position:relative;width:calc(402px * var(--air2-scale,1));height:calc(874px * var(--air2-scale,1));overflow:hidden}
+#demo{position:absolute!important;inset:0!important;width:402px!important;height:874px!important;margin:0!important;overflow:hidden;background:#f9f7f5;transform:scale(var(--air2-scale,1));transform-origin:top left}
+@media (min-width:431px){#air2-phone-shell{box-shadow:0 20px 55px rgba(47,28,35,.12)}}
